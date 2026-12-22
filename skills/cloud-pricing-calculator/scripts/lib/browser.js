@@ -41,6 +41,8 @@ async function browserOptions() {
 }
 
 // Small CLI helpers shared by the scripts.
+// On/off options never take the next word as their value, so `--headed spec.json` works in any order.
+const SWITCHES = new Set(["headed", "share", "no-share", "save", "options"]);
 function parseArgs(argv) {
 	const out = { _: [] };
 	for (let i = 0; i < argv.length; i++) {
@@ -48,7 +50,7 @@ function parseArgs(argv) {
 		if (!a.startsWith("--")) { out._.push(a); continue; }
 		const [k, v] = a.slice(2).split("=");
 		if (v !== undefined) out[k] = v;
-		else if (argv[i + 1] && !argv[i + 1].startsWith("--")) out[k] = argv[++i];
+		else if (!SWITCHES.has(k) && argv[i + 1] && !argv[i + 1].startsWith("--")) out[k] = argv[++i];
 		else out[k] = true;
 	}
 	return out;
