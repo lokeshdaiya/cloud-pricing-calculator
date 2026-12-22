@@ -1,8 +1,24 @@
 {
   "name": "cloud-pricing-calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build cost estimates on the official Azure Pricing Calculator and AWS Pricing Calculator with Playwright: share links, the calculators' own exports and per-service monthly costs, from a JSON spec.",
-  "author": { "name": "Lokesh Daiya" },
+  "author": {
+    "name": "Lokesh Daiya"
+  },
   "license": "MIT",
-  "keywords": ["azure", "aws", "pricing", "cost-estimate", "pricing-calculator", "playwright", "finops"]
+  "keywords": [
+    "azure",
+    "aws",
+    "pricing",
+    "pricing-calculator",
+    "azure-pricing-calculator",
+    "aws-pricing-calculator",
+    "cost-estimate",
+    "cloud-cost",
+    "presales",
+    "finops",
+    "playwright"
+  ],
+  "homepage": "https://github.com/lokeshdaiya/cloud-pricing-calculator",
+  "repository": "https://github.com/lokeshdaiya/cloud-pricing-calculator"
 }

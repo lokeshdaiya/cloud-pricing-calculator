@@ -1,6 +1,6 @@
 {
   "name": "cloud-pricing-calculator",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build cost estimates on the official Azure and AWS pricing calculators with Playwright, from a JSON spec.",
   "license": "MIT",
   "private": true,
